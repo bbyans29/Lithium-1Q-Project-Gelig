@@ -1,0 +1,131 @@
+body {
+    font-family:'Poppins', Arial, sans-serif;
+    background:linear-gradient(to bottom, #fed1c7,#fe8dc6);
+    margin: 0;
+}
+
+a {
+    text-decoration:none;
+    color:black;
+}
+
+.header {
+    background-color:#ebb1b1;
+    padding:6px;
+    display: flex;
+}
+
+
+/* This is for topic*/
+
+.navbar {
+    display:flex;
+    align-items:center;
+    gap:25px;
+    margin-left:auto;
+    margin-right: 10px;
+    font-size:24px;
+    font-weight: bold;
+}
+
+.content {
+    text-align:center;
+    margin:30px;
+    text-shadow: 0 0 20px rgb(255, 255, 255);
+}
+
+.contenttopic {
+    margin: 50px;
+    font-size: 18px;
+}
+
+.sources {
+    text-align:left;
+    margin:40px;
+}
+
+.row1 {
+    display: flex;
+    gap: 25px;
+}
+.row1 p {
+    text-align: justify;
+}
+.row1 img {
+    width: 500px;
+    height: 270px;
+    box-shadow: 0 0 20px rgb(255, 255, 255);
+}
+.row2 {
+    display: flex;
+    gap: 25px;
+}
+.row2 img {
+    width: 500px;
+    height: auto;
+    box-shadow: 0 0 20px rgb(255, 255, 255);
+}
+.row2 p {
+    text-align: justify;
+    padding:10px;
+}
+
+.content h1 {
+    margin-bottom:20px;
+}
+
+.main-image {
+    width:700px;
+    height:400px;
+    padding:15px;
+    box-shadow: 0 0 20px rgb(255, 255, 255);
+}
+
+.overview {
+    text-align:left;
+    margin:30px;
+    padding:20px;
+    margin:30px;
+    font-size: 18px;
+}
+
+.row {
+    display:flex;
+    align-items:center;
+    margin:20px;
+}
+
+
+.col {
+    display:flex;
+    padding:20px;
+}
+
+.col img {
+    width:100px;
+    height:auto;
+}
+
+.navactive a {
+    color:rgb(250, 31, 115);
+}
+
+.section2 {
+    display:flex;
+    justify-content:center;
+}
+
+.section1 {
+    text-align:justify;
+    margin:30px;
+    font-size: 18px;
+}
+
+.moreinfo {
+    text-align:left;
+}
+
+.highlight {
+  color:rgb(250, 31, 115);
+  font-weight:bold;
+}
